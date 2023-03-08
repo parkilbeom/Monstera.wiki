@@ -1,13 +1,13 @@
 📌 [type] 종류
 ---
-● feat : 새로운 기능 추가 & HTML 파일 생성 </br>
-● fix : 버그 수정 </br>
-● style : 컴포넌트 스타일 및 테마 변경 등의 수정 사항 </br>
-● chore : 화면 및 로직의 변화가 없는 작업(ex: 파일 구조 변경, 리팩토링) </br>
-● comment: 필요한 주석 추가 및 변경 </br>
-● test : Test 관련한 코드의 추가, 수정 </br>
-● setting : Eslint, dependency, config 파일 등의 수정 사항 </br>
-● docs : README 파일 수정 </br>
+● feat : 새로운 기능 추가 & HTML 파일 생성 </br></br>
+● fix : 버그 수정 </br></br>
+● style : 컴포넌트 스타일 및 테마 변경 등의 수정 사항 </br></br>
+● chore : 화면 및 로직의 변화가 없는 작업(ex: 파일 구조 변경, 리팩토링) </br></br>
+● comment: 필요한 주석 추가 및 변경 </br></br>
+● test : Test 관련한 코드의 추가, 수정 </br></br>
+● setting : Eslint, dependency, config 파일 등의 수정 사항 </br></br>
+● docs : README 파일 수정 </br></br>
 
 
 
