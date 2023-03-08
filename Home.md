@@ -4,9 +4,9 @@ Welcome to the Monstera wiki! 🙌
 ☘️구성원
 ---
 
-|  박일범 |  김도현 | 이연주 | 김현진 | 정보화 |
-| :------------ | :-------------: | ------------: | :-------------: | ------------: |
-|  박일범 |  김도현 | 이연주 | 김현진 | 정보화 |
+First Header  | Second Header | Second Header | Second Header | Second Header
+------------- | ------------- | ------------- | ------------- | -------------
+Content Cell  | Content Cell | Content Cell | Content Cell | Content Cell
 {: .table}
 
 
