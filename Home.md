@@ -7,7 +7,6 @@ Welcome to the Monstera wiki! 🙌
 First Header  | Second Header | Second Header | Second Header | Second Header
 ------------- | ------------- | ------------- | ------------- | -------------
 Content Cell  | Content Cell | Content Cell | Content Cell | Content Cell
-{: .table}
 
 
 <br/>
