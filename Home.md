@@ -4,7 +4,7 @@ Welcome to the Monstera wiki! 🙌
 ☘️구성원
 ---
 
-First Header  | Second Header | Second Header | Second Header | Second Header
+박일범  | 김도현 | 김현진 | 이연주 | 정보화
 ------------- | ------------- | ------------- | ------------- | -------------
 Content Cell  | Content Cell | Content Cell | Content Cell | Content Cell
 
