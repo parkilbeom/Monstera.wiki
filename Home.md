@@ -12,7 +12,7 @@ Welcome to the Monstera wiki! 🙌
 {: .table}
 
 
-<br/><br/>
+<br/>
 
 
 ☘️ 프로젝트 기간
