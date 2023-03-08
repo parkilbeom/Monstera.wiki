@@ -1,4 +1,4 @@
-Welcome to the Monstera wiki!
+Welcome to the Monstera wiki! 🙌
 ===
 
 ☘️구성원
